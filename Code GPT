@@ -1,0 +1,11 @@
+git --version
+cd APPV_PILO_Web
+git init
+echo "# APPV_PILO_Web" > README.md
+git add .
+git commit -m "Initialisation du projet APPV PILO Web"
+git branch -M main
+git remote add origin https://github.com/sebastienlestienne-coder/APPV_PILO_Web.git
+git remote set-url origin https://github.com/sebastienlestienne-coder/APPV_PILO_Web.git
+git push -u origin main
+
